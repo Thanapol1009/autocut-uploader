@@ -1,7 +1,11 @@
 <!DOCTYPE html>
 <meta charset="utf-8">
 <title>AUTO CUT Uploader</title>
-<p style="font-family:sans-serif">กำลังส่งกลับไปที่โปรแกรม AUTO CUT Uploader</p>
+<body style="font-family:sans-serif;text-align:center;padding:60px">
+<h2>กำลังส่งกลับไปที่โปรแกรม</h2>
+<p><a id="go" href="/">ถ้าไม่เด้งเอง กดตรงนี้</a></p>
 <script>
-location.replace("http://localhost:8723/tiktok/callback" + location.search);
+var u = "http://localhost:8723/tiktok/callback" + location.search;
+document.getElementById("go").href = u;
+location.replace(u);
 </script>
